@@ -1,5 +1,3 @@
-# UniProtProvider Development Guide
-
 All type providers extend the interface provided by the [Type Provider SDK](https://github.com/fsprojects/FSharp.TypeProviders.SDK).
 
 The `UniProtProvider` implementation consists of two core components: [DesignTime](https://github.com/Senya-P/UniProtProvider/tree/main/src/UniProtProvider.DesignTime) and [RunTime](https://github.com/Senya-P/UniProtProvider/tree/main/src/UniProtProvider.Runtime).
